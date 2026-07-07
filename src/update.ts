@@ -433,7 +433,8 @@ export async function updateGlobalSkills(
   }
 
   if (updates.length === 0) {
-    console.log(`${TEXT}✓ All global skills are up to date${RESET}`);
+    console.log(`${TEXT}✓ All checkable global skills are up to date${RESET}`);
+    printSkippedSkills(skipped);
     return { successCount, failCount, checkedCount };
   }
 
